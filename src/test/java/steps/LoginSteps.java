@@ -3,8 +3,6 @@ package steps;
 import io.cucumber.java.en.*;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.manager.SeleniumManager;
-
 import java.time.Duration;
 
 public class LoginSteps {
